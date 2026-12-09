@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Kedai Billiard')</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/favicon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@700&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -14,7 +15,7 @@
     <!-- Navbar -->
     <header class="border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md px-6 md:px-12 py-4 flex items-center justify-between sticky top-0 z-40">
         <a href="{{ route('beranda') }}" class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-full bg-billiard-yellow text-black font-display font-bold flex items-center justify-center text-sm">8</span>
+            <span class="w-8 h-8 rounded-full bg-billiard-yellow text-black font-display font-bold flex items-center justify-center text-sm">1</span>
             <span class="font-display text-xl tracking-wider uppercase">KEDAI BILLIARD</span>
         </a>
 
@@ -55,7 +56,7 @@
                 <!-- Kolom 1: Brand -->
                 <div>
                     <div class="flex items-center gap-3 mb-3">
-                        <span class="w-7 h-7 rounded-full bg-billiard-yellow text-black font-display font-bold flex items-center justify-center text-xs">8</span>
+                        <span class="w-7 h-7 rounded-full bg-billiard-yellow text-black font-display font-bold flex items-center justify-center text-xs">1</span>
                         <span class="font-display text-lg tracking-wider uppercase">KEDAI BILLIARD</span>
                     </div>
                     <p class="text-xs text-zinc-400 leading-relaxed max-w-xs">
@@ -93,5 +94,20 @@
         </div>
     </footer>
 
-</body>
+<script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const alerts = document.querySelectorAll('.auto-dismiss-alert');
+            alerts.forEach(function (alert) {
+                setTimeout(function () {
+                    alert.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    alert.style.opacity = '0';
+                    alert.style.transform = 'translateY(-6px)';
+                    setTimeout(function () {
+                        alert.remove();
+                    }, 500);
+                }, 5000); // Hilang otomatis setelah 5 detik (5000 ms)
+            });
+        });
+    </script>
+</body>    
 </html>

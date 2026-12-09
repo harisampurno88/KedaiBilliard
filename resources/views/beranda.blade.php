@@ -26,7 +26,7 @@
         </a>
     </div>
 
-    <!-- Baris Bawah Hero (Tanpa Garis Pembatas) -->
+    <!-- Baris Bawah Hero -->
     <div class="max-w-7xl w-full mx-auto flex items-center justify-between text-xs text-zinc-300 pt-6">
         <div class="flex items-center gap-2.5">
             <span class="w-5 h-0.5 bg-billiard-yellow inline-block"></span>
@@ -38,7 +38,7 @@
     </div>
 </section>
 
-<!-- SECTION JADWAL ACARA -->
+<!-- SECTION JADWAL ACARA (6 KARTU) -->
 <section id="acara" class="max-w-7xl w-full mx-auto px-6 md:px-12 py-20">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
         <div>
@@ -50,7 +50,7 @@
         </p>
     </div>
 
-    <!-- 3 Kartu Acara -->
+    <!-- Grid 6 Kartu Acara (3 Kolom Desktop, 1 Kolom Mobile) -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         
         <!-- Acara 1: Turnamen -->
@@ -104,6 +104,60 @@
             <div class="flex items-center justify-between pt-4 border-t border-zinc-800/60 text-xs">
                 <span class="text-zinc-300 font-medium">Meja 07 – 10</span>
                 <a href="{{ route('pesan.index') }}" class="text-billiard-yellow hover:underline font-medium">Reservasi Tempat ↗</a>
+            </div>
+        </div>
+
+        <!-- Acara 4: Tantangan 9-Ball -->
+        <div class="bg-billiard-card border border-zinc-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+            <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                    <span class="px-2.5 py-1 rounded-md bg-rose-500/10 text-rose-400 font-medium">Tantangan</span>
+                    <span class="text-zinc-400">Setiap Minggu · 19.30 WIB</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-2">9-BALL KING OF TABLE</h3>
+                <p class="text-zinc-400 text-xs leading-relaxed mb-6">
+                    Tantang pemegang takhta meja utama dalam format race-to-3. Pertahankan kemenangan beruntun untuk meraih voucher main gratis.
+                </p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-zinc-800/60 text-xs">
+                <span class="text-zinc-300 font-medium">Meja 08 – 10</span>
+                <a href="{{ route('pesan.index') }}" class="text-billiard-yellow hover:underline font-medium">Daftar Tantangan ↗</a>
+            </div>
+        </div>
+
+        <!-- Acara 5: Promo Mahasiswa -->
+        <div class="bg-billiard-card border border-zinc-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+            <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                    <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-400 font-medium">Student Pass</span>
+                    <span class="text-zinc-400">Setiap Rabu · 18.00–23.00</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-2">CAMPUS NIGHT SPECIAL</h3>
+                <p class="text-zinc-400 text-xs leading-relaxed mb-6">
+                    Potongan tarif khusus 25% untuk pelajar dan mahasiswa aktif cukup dengan menunjukkan kartu identitas saat check-in meja.
+                </p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-zinc-800/60 text-xs">
+                <span class="text-zinc-300 font-medium">Meja 01 – 05</span>
+                <a href="{{ route('pesan.index') }}" class="text-billiard-yellow hover:underline font-medium">Pesan Sekarang ↗</a>
+            </div>
+        </div>
+
+        <!-- Acara 6: Paket Begadang Akhir Pekan -->
+        <div class="bg-billiard-card border border-zinc-800/80 rounded-2xl p-6 flex flex-col justify-between hover:border-zinc-700 transition">
+            <div>
+                <div class="flex items-center justify-between text-xs mb-4">
+                    <span class="px-2.5 py-1 rounded-md bg-billiard-yellow/10 text-billiard-yellow font-medium">Paket Malam</span>
+                    <span class="text-zinc-400">Jumat – Sabtu · 23.00–02.00</span>
+                </div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-2">MIDNIGHT BREAK SESSION</h3>
+                <p class="text-zinc-400 text-xs leading-relaxed mb-6">
+                    Paket bermain larut malam selama 3 jam non-stop dengan harga bundling hemat plus gratis camilan untuk satu meja.
+                </p>
+            </div>
+            <div class="flex items-center justify-between pt-4 border-t border-zinc-800/60 text-xs">
+                <span class="text-zinc-300 font-medium">Semua Meja 9 FT</span>
+                <a href="{{ route('pesan.index') }}" class="text-billiard-yellow hover:underline font-medium">Amankan Slot ↗</a>
             </div>
         </div>
 

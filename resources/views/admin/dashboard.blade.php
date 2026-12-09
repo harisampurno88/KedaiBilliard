@@ -23,8 +23,9 @@
 
     <!-- Notifikasi & Tombol Kirim WhatsApp -->
     @if(session('success'))
-        <div class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm rounded-xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <span>{{ session('success') }}</span>
+    <div class="auto-dismiss-alert bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm rounded-xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <span>{{ session('success') }}</span>
+        <div class="flex items-center gap-3">
             @if(session('wa_link'))
                 <a href="{{ session('wa_link') }}" target="_blank"
                    style="background-color: #10B981; color: #000000;"
@@ -32,8 +33,13 @@
                     Kirim Notifikasi WhatsApp Sekarang ↗
                 </a>
             @endif
+            <button type="button" onclick="this.closest('.auto-dismiss-alert').remove()"
+                    class="text-emerald-400 hover:text-white text-lg leading-none px-1 cursor-pointer" title="Tutup">
+                ×
+            </button>
         </div>
-    @endif
+    </div>
+@endif
 
     <!-- BAGIAN 1: KONTROL STATUS MEJA -->
     <div class="mb-10">

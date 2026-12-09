@@ -7,10 +7,14 @@
 
     <!-- Notifikasi Sukses -->
     @if(session('success'))
-        <div class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm rounded-xl p-4 mb-6">
-            {{ session('success') }}
-        </div>
-    @endif
+    <div class="auto-dismiss-alert bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm rounded-xl p-4 mb-6 flex items-center justify-between gap-3">
+        <span>{{ session('success') }}</span>
+        <button type="button" onclick="this.closest('.auto-dismiss-alert').remove()"
+                class="text-emerald-400 hover:text-white text-lg leading-none px-1 cursor-pointer" title="Tutup">
+            ×
+        </button>
+    </div>
+@endif
 
     <!-- Header -->
     <div class="mb-8">
